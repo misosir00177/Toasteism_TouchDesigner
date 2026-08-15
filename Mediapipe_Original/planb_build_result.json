@@ -1,0 +1,36 @@
+{
+  "component": "/project1/PLAN_B_ChewDetector",
+  "source": "/project1/MediaPipe/face_tracking/blend_shapes",
+  "children": [
+    "/project1/PLAN_B_ChewDetector/out1",
+    "/project1/PLAN_B_ChewDetector/README",
+    "/project1/PLAN_B_ChewDetector/reset_count",
+    "/project1/PLAN_B_ChewDetector/chew_detector",
+    "/project1/PLAN_B_ChewDetector/chew_detector_callbacks"
+  ],
+  "parameters": {
+    "Enabled": true,
+    "Sourceop": "/project1/MediaPipe/face_tracking/blend_shapes",
+    "Openthreshold": 0.18,
+    "Closethreshold": 0.1,
+    "Smoothtime": 0.08,
+    "Minduration": 0.12,
+    "Maxduration": 1.2,
+    "Cooldown": 0.12,
+    "Activityhold": 1.0,
+    "Ratewindow": 30.0,
+    "Testmode": false,
+    "Testmouthopen": 0.0
+  },
+  "output_channels": [
+    "face_detected",
+    "mouth_open_raw",
+    "mouth_open",
+    "mouth_state",
+    "chew_pulse",
+    "is_chewing",
+    "chew_count",
+    "chew_rate"
+  ],
+  "errors": []
+}
